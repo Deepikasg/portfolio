@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepika SG | Portfolio</title>
+  <style>
+    /* General reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      animation: fadeInDown 1.2s ease-in-out;
+    }
+
+    .profile-img {
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #38bdf8;
+      margin-bottom: 1rem;
+      box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+      animation: zoomIn 1.5s ease;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      color: #38bdf8;
+    }
+
+    header p {
+      color: #cbd5e1;
+      margin: 0.5rem 0;
+    }
+
+    .links {
+      margin-top: 0.5rem;
+    }
+
+    .links a {
+      color: #38bdf8;
+      margin: 0 0.5rem;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .links a:hover {
+      color: #0ea5e9;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 2.5rem auto;
+      padding: 1rem;
+      animation: fadeInUp 1.5s ease;
+      background: #1e293b;
+      border-radius: 1rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      color: #38bdf8;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #38bdf8;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    .project {
+      background: #334155;
+      padding: 1rem;
+      border-radius: 0.7rem;
+      margin-bottom: 1rem;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+      background: #475569;
+    }
+
+    .contact {
+      text-align: center;
+      margin: 3rem auto;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.8rem 1.5rem;
+      background: #38bdf8;
+      color: #0f172a;
+      font-weight: 600;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .button:hover {
+      background: #0ea5e9;
+      transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes zoomIn {
+      from { opacity: 0; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="dp1l&t.jpg" alt="Deepika SG" class="profile-img" />
+    <h1>Deepika SG</h1>
+    <p>Java Full Stack Developer | Coder | Innovator</p>
+    <div class="links">
+      <a href="mailto:deepika.sg11@gmail.com">📧 Email</a> |
+      <a href="https://linkedin.com/in/deepika-s-g">💼 LinkedIn</a> |
+      <a href="https://github.com/Deepiksg">💻 GitHub</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <p><strong>B.E. Computer Science and Engineering</strong> – Rajalakshmi Engineering College (2021–2025)  
+      <br>CGPA: 8.37 / 10.00</p>
+    <ul>
+      <li><strong>HSC</strong> – Kendriya Vidyalaya No.1 INS Rajali (2021) – 90%</li>
+      <li><strong>SSLC</strong> – Kendriya Vidyalaya No.1 INS Rajali (2020) – 90%</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <ul>
+      <li><strong>LTIMindtree</strong> – Java Full Stack Developer (Jul 2025 – Sept 2025)
+        <br>Projects: Movie Booking App, Virtual IT Clinic Support
+      </li>
+      <li><strong>CSC IT</strong> – Coding Mentor (Apr 2025 – Jun 2025)
+        <br>Tutored 20+ students in C, C++, Java, Python
+      </li>
+      <li><strong>Electronic Arts</strong> – Software Engineering Simulation
+        <br>Proposed features for Sims & FIFA; built C++ Wishlist project
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <p><strong>Languages:</strong> Java, C++, C, Python, JavaScript</p>
+    <p><strong>Web:</strong> HTML, CSS, PHP, React, Node.js</p>
+    <p><strong>Tools:</strong> Eclipse, Figma, MySQL Workbench, MongoDB Atlas, Tableau</p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="project">
+      <strong>Expense Tracker</strong> – React, Node.js, MongoDB  
+      <p>Tracks income, expenses, and savings with dashboards and Excel export.</p>
+    </div>
+    <div class="project">
+      <strong>Toll Tax System (IoT)</strong> – Arduino + Embedded C  
+      <p>Mini toll system using sensors and embedded programming.</p>
+    </div>
+    <div class="project">
+      <strong>Mycotoxin Detection (Deep Learning)</strong>  
+      <p>Predicts spoiled food using CNN for image classification.</p>
+    </div>
+    <div class="project">
+      <strong>Product Filterer (RPA)</strong> – UiPath Studio  
+      <p>Automated data scraping and product filtering from e-commerce sites.</p>
+    </div>
+    <div class="project">
+      <strong>Student Database Management System</strong> – Java Swing + MySQL  
+      <p>Manages student data, marks, and attendance with login functionality.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Achievements & Activities</h2>
+    <ul>
+      <li>Active Member – REC Debate Union (2023–2025)</li>
+      <li>Host – International Women’s Day Event (2022)</li>
+      <li>National Handball Player (KVS U-14)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Research Papers</h2>
+    <p><strong>AI-Powered Multimodal Medical Image Analysis</strong> – Published in ISBN Proceedings, IEEE Conferences (ICBMESH 2025, IACIASS 2025)</p>
+    <p><strong>Blue Brain Technology</strong> – Presented at Sri Venkateswara College Symposium (2022)</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <p>Let’s connect and collaborate on innovative projects!</p>
+    <a href="mailto:deepika.sg11@gmail.com" class="button">Say Hello 👋</a>
+  </section>
+</body>
+</html>
